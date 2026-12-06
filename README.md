@@ -72,3 +72,7 @@ claude plugin test .
 El dibujo y las animaciones están en `hooks/clawd.ts` y la lógica en `hooks/register.tsx`. `hooks/make-colors.js` es el ayudante de paletas de Claude Code.
 
 Licencia MIT.
+
+---
+## Enlaces
+[[mods_claude|Mods de Claude]]
