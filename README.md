@@ -1,6 +1,6 @@
 # blue_clawd
 
-![[front.jpeg|735]]
+![[10_proyectos/08_blue_clawd/assets/front.jpeg|735]]
 
 Un mod para la **app de escritorio de Claude Code**: cambia el acento a azul y pone un **Clawd azul en pixel art**, dibujado a partir del logo de bloques que Claude Code muestra al iniciar, parado sobre la esquina superior derecha de la barra del prompt. Clawd reacciona a lo que pasa en la sesión.
 
